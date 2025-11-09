@@ -1,0 +1,181 @@
+headerbar button {
+  min-height: 20px; }
+
+headerbar,
+.titlebar:not(headerbar) {
+  min-height: 34px;
+  padding: 0 7px; }
+
+headerbar.default-decoration,
+.default-decoration.titlebar {
+  min-height: 34px;
+  padding: 0 7px; }
+
+headerbar.default-decoration button.titlebutton,
+.titlebar.default-decoration button.titlebutton {
+  padding: 0;
+  background-position: center;
+  min-width: 26px;
+  min-height: 26px;
+  margin: 0 -4px 0 -4px; }
+
+headerbar button.titlebutton,
+.titlebar button.titlebutton {
+  padding: 0;
+  min-width: 28px;
+  min-height: 28px;
+  margin: 0 -4px 0 -4px;
+  background-size: 28px;
+  border-color: transparent;  
+  background-image: none;
+  color: transparent;
+  background-color: transparent;
+  transition: all 400ms cubic-bezier(0.09, 0.6, 0.05, 0.94); }
+  headerbar button.titlebutton.close, .titlebar button.titlebutton.close,
+  headerbar button.titlebutton.minimize, .titlebar button.titlebutton.minimize,
+  headerbar button.titlebutton.maximize, .titlebar button.titlebutton.maximize,
+  .maximized headerbar button.titlebutton.maximize, .maximized .titlebar button.titlebutton.maximize {
+    color: transparent;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-width: 0px; 
+    box-shadow:none; }
+    headerbar button.titlebutton.close:hover, .titlebar button.titlebutton.close:hover,
+    headerbar button.titlebutton.minimize:hover, .titlebar button.titlebutton.minimize:hover,
+    headerbar button.titlebutton.maximize:hover, .titlebar button.titlebutton.maximize:hover,
+    .maximized headerbar button.titlebutton.maximize:hover, .maximized .titlebar button.titlebutton.maximize:hover {
+      color: transparent;
+      transition: all 11ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      box-shadow: none; }
+    headerbar button.titlebutton.close:active, .titlebar button.titlebutton.close:active,
+    headerbar button.titlebutton.minimize:active, .titlebar button.titlebutton.minimize:active,
+    headerbar button.titlebutton.maximize:active, .titlebar button.titlebutton.maximize:active,
+    .maximized headerbar button.titlebutton.maximize:active, .maximized .titlebar button.titlebutton.maximize:active  {
+      color: transparent;
+      box-shadow: none;
+      background-color: transparent; }
+    headerbar button.titlebutton.close:backdrop, .titlebar button.titlebutton.close:backdrop,
+    headerbar button.titlebutton.minimize:backdrop, .titlebar button.titlebutton.minimize:backdrop,
+    headerbar button.titlebutton.maximize:backdrop, .titlebar button.titlebutton.maximize:backdrop,
+    .maximized headerbar button.titlebutton.maximize:backdrop, .maximized .titlebar button.titlebutton.maximize:backdrop {
+      border-color: transparent;
+      color: transparent;
+      opacity: 1;  
+      background-color: transparent;
+      background-position: center;
+      background-repeat: no-repeat;
+      box-shadow: none; }
+    headerbar button.titlebutton.close:hover:backdrop, .titlebar button.titlebutton.close:hover:backdrop,
+    headerbar button.titlebutton.minimize:hover:backdrop, .titlebar button.titlebutton.minimize:hover:backdrop,
+    headerbar button.titlebutton.maximize:hover:backdrop, .titlebar button.titlebutton.maximize:hover:backdrop,
+    .maximized headerbar button.titlebutton.maximize:hover:backdrop, .maximized .titlebar button.titlebutton.maximize:hover:backdrop {
+      transition: all 11ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      box-shadow: none;
+      color: transparent; }
+    headerbar button.titlebutton.close:active:backdrop, .titlebar button.titlebutton.close:active:backdrop,
+    headerbar button.titlebutton.minimize:active:backdrop, .titlebar button.titlebutton.minimize:active:backdrop,
+    headerbar button.titlebutton.maximize:active:backdrop, .titlebar button.titlebutton.maximize:active:backdrop,
+    .maximized headerbar button.titlebutton.maximize:active:backdrop, .maximized .titlebar button.titlebutton.maximize:active:backdrop  {
+      color: transparent;
+      box-shadow: none;
+      background-color: transparent; }
+
+  headerbar button.titlebutton.close, .titlebar button.titlebutton.close {
+    background-image: url("../assets/window_controls/button-close.svg"),
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.2) 6.0px, alpha(@theme_color2, 0.6) 5.1px, transparent 7px),
+      linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    headerbar button.titlebutton.close:hover, .titlebar button.titlebutton.close:hover {
+      background-size: 30px;
+      background-image: url("../assets/window_controls/button-close.svg"),
+        radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.2) 6.0px, alpha(@theme_color2, 0.6) 5.4px, transparent 8px),
+        linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    headerbar button.titlebutton.close:active, .titlebar button.titlebutton.close:active {
+      background-image: 
+        radial-gradient(circle closest-side at 50% 50%, alpha(#9f4031, 1) 8.0px, alpha(@theme_color2, 0.6) 2px, transparent 9px),
+        linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    headerbar button.titlebutton.close:backdrop, .titlebar button.titlebutton.close:backdrop {
+      background-image:
+        radial-gradient(circle closest-side at 50% 50%, alpha(#822617, 0.5) 7.9px, transparent 1px),
+        linear-gradient(to bottom, @theme_color10, @theme_color7);}
+    headerbar button.titlebutton.close:hover:backdrop, .titlebar button.titlebutton.close:hover:backdrop {
+       background-image:
+         radial-gradient(circle closest-side at 50% 50%, alpha(#822617, 1) 7.9px, transparent 1px),
+         linear-gradient(to bottom, @theme_color10, @theme_color7); }
+
+  headerbar button.titlebutton.minimize, .titlebar button.titlebutton.minimize {
+    background-image: url("../assets/window_controls/button-minimize.png"), url("../assets/window_controls/button-minimize-shadow.png"),
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 7.4px, alpha(@theme_color2, 0.6) 3.0px, transparent 8.4px),
+      radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 7.4px, transparent 2px),
+      radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 8.4px, transparent 2px),
+      linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+  headerbar button.titlebutton.maximize, .titlebar button.titlebutton.maximize {
+    background-image: url("../assets/window_controls/button-maximize.png"), url("../assets/window_controls/button-maximize-shadow.png"),
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 7.4px, alpha(@theme_color2, 0.6) 3.0px, transparent 8.4px),
+      radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 7.4px, transparent 2px),
+      radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 8.4px, transparent 2px),
+      linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+  .maximized headerbar button.titlebutton.maximize, .maximized .titlebar button.titlebutton.maximize {
+    background-image: url("../assets/window_controls/button-unmaximize.png"), url("../assets/window_controls/button-unmaximize-shadow.png"),
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 7.4px, alpha(@theme_color2, 0.6) 3.0px, transparent 8.4px),
+      radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 7.4px, transparent 2px),
+      radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 8.4px, transparent 2px),
+      linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    headerbar button.titlebutton.minimize:hover, .titlebar button.titlebutton.minimize:hover {
+      background-image: url("../assets/window_controls/button-minimize-hover.png"), url("../assets/window_controls/button-minimize-hover-shadow.png"),
+        radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 8.0px, alpha(@theme_color2, 0.6) 3px, transparent 9px),
+        radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 8px, transparent 2px),
+        radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 9px, transparent 2px),
+        linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    headerbar button.titlebutton.maximize:hover, .titlebar button.titlebutton.maximize:hover {
+      background-image: url("../assets/window_controls/button-maximize-hover.png"), url("../assets/window_controls/button-maximize-hover-shadow.png"),
+        radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 8.0px, alpha(@theme_color2, 0.6) 3px, transparent 9px),
+        radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 8px, transparent 2px),
+        radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 9px, transparent 2px),
+        linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+    .maximized headerbar button.titlebutton.maximize:hover, .maximized .titlebar button.titlebutton.maximize:hover {
+      background-image: url("../assets/window_controls/button-unmaximize-hover.png"), url("../assets/window_controls/button-unmaximize-hover-shadow.png"),
+        radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color13, 0.3) 8px, alpha(@theme_color2, 0.6) 3px, transparent 9px),
+        radial-gradient(circle closest-side at 51% 51%, alpha(@theme_color2, 0.7) 8px, transparent 2px),
+        radial-gradient(circle closest-side at 50% 45%, alpha(@theme_color, 0.7) 9px, transparent 2px),
+        linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+
+  
+  headerbar button.titlebutton.minimize:active, .titlebar button.titlebutton.minimize:active,
+  headerbar button.titlebutton.maximize:active, .titlebar button.titlebutton.maximize:active,
+  .maximized headerbar button.titlebutton.maximize:active, .maximized .titlebar button.titlebutton.maximize:active {
+    background-image: 
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color12, 0.3) 7.0px, alpha(@theme_color2, 0.6) 3px, transparent 8px),
+      linear-gradient(to bottom, shade(@theme_color6, 0.7), @theme_color11); }
+
+  headerbar button.titlebutton.minimize:backdrop, .titlebar button.titlebutton.minimize:backdrop,
+  headerbar button.titlebutton.maximize:backdrop, .titlebar button.titlebutton.maximize:backdrop,
+  .maximized headerbar button.titlebutton.maximize:backdrop, .maximized .titlebar button.titlebutton.maximize:backdrop {
+    background-image:      
+      radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color6, 1) 7.9px, transparent 1px),
+      linear-gradient(to bottom, @theme_color10, @theme_color7);}
+  headerbar button.titlebutton.minimize:hover:backdrop, .titlebar button.titlebutton.minimize:hover:backdrop,
+  headerbar button.titlebutton.maximize:hover:backdrop, .titlebar button.titlebutton.maximize:hover:backdrop,
+  .maximized headerbar button.titlebutton.maximize:hover:backdrop, .maximized .titlebar button.titlebutton.maximize:hover:backdrop {
+     background-image:
+       radial-gradient(circle closest-side at 50% 50%, alpha(@theme_color9, 1) 7.9px, transparent 1px),
+       linear-gradient(to bottom, @theme_color10, @theme_color7); }
+
+  headerbar button.titlebutton.close, .titlebar button.titlebutton.close {
+    border-radius: 0 18px 18px 0; }
+  headerbar button.titlebutton.minimize, .titlebar button.titlebutton.minimize {
+    border-radius: 18px 0 0 18px; }
+  headerbar button.titlebutton.maximize, .titlebar button.titlebutton.maximize {
+    border-radius: 0; }
+  headerbar button.titlebutton.close:first-child, .titlebar button.titlebutton.close:first-child {
+    border-radius: 18px 0 0 18px; }
+  headerbar button.titlebutton.close:last-child, .titlebar button.titlebutton.close:last-child {
+    border-radius: 0 18px 18px 0; }
+  headerbar button.titlebutton.close:only-child, .titlebar button.titlebutton.close:only-child {
+    border-radius: 18px; }
+  headerbar button.titlebutton.minimize:first-child, .titlebar button.titlebutton.minimize:first-child {
+    border-radius: 18px 0 0 18px; }
+  headerbar button.titlebutton.minimize:last-child, .titlebar button.titlebutton.minimize:last-child,
+  headerbar button.titlebutton.maximize:last-child, .titlebar button.titlebutton.maximize:last-child {
+    border-radius: 0 18px 18px 0; }
+
